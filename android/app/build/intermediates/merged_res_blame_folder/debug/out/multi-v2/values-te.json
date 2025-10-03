@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.chat_ai_1.app-mergeDebugResources-9:/values-te/values-te.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\parth\\.gradle\\caches\\transforms-4\\ec889ad7602b837a1872f53a5db931a2\\transformed\\core-1.6.0\\res\\values-te\\values-te.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "100",
+                        "endOffsets": "151"
+                    }
+                }
+            ]
+        }
+    ]
+}

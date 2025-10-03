@@ -1,0 +1,14 @@
+com.example.chat_ai_1.app-jetified-window-1.0.0-beta04-0 C:\Users\parth\.gradle\caches\transforms-4\004430c72a90aba20b8561f91502f868\transformed\jetified-window-1.0.0-beta04\res
+com.example.chat_ai_1.app-jetified-annotation-experimental-1.1.0-1 C:\Users\parth\.gradle\caches\transforms-4\297edaa70fba79696246f76e8724a152\transformed\jetified-annotation-experimental-1.1.0\res
+com.example.chat_ai_1.app-jetified-window-java-1.0.0-beta04-2 C:\Users\parth\.gradle\caches\transforms-4\9dae7a2a89f206066fda7ff1d2c1c406\transformed\jetified-window-java-1.0.0-beta04\res
+com.example.chat_ai_1.app-core-1.6.0-3 C:\Users\parth\.gradle\caches\transforms-4\ec889ad7602b837a1872f53a5db931a2\transformed\core-1.6.0\res
+com.example.chat_ai_1.app-packaged_res-4 C:\Users\parth\AppData\Local\Pub\Cache\hosted\pub.dev\file_picker-8.0.5\android\build\intermediates\packaged_res\debug
+com.example.chat_ai_1.app-packaged_res-5 C:\Users\parth\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.19\android\build\intermediates\packaged_res\debug
+com.example.chat_ai_1.app-pngs-6 C:\Users\parth\Downloads\chat_ai\chat_ai_1\android\app\build\generated\res\pngs\debug
+com.example.chat_ai_1.app-resValues-7 C:\Users\parth\Downloads\chat_ai\chat_ai_1\android\app\build\generated\res\resValues\debug
+com.example.chat_ai_1.app-rs-8 C:\Users\parth\Downloads\chat_ai\chat_ai_1\android\app\build\generated\res\rs\debug
+com.example.chat_ai_1.app-mergeDebugResources-9 C:\Users\parth\Downloads\chat_ai\chat_ai_1\android\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.chat_ai_1.app-mergeDebugResources-10 C:\Users\parth\Downloads\chat_ai\chat_ai_1\android\app\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.chat_ai_1.app-merged_res-11 C:\Users\parth\Downloads\chat_ai\chat_ai_1\android\app\build\intermediates\merged_res\debug
+com.example.chat_ai_1.app-debug-12 C:\Users\parth\Downloads\chat_ai\chat_ai_1\android\app\src\debug\res
+com.example.chat_ai_1.app-main-13 C:\Users\parth\Downloads\chat_ai\chat_ai_1\android\app\src\main\res
